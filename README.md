@@ -5,9 +5,9 @@ Artefacts du projet ÉLIORA (M2 ILSII, UJKZ), domaine Santé, dont la publicatio
 ## Espaces de noms
 | Ressource | URI |
 |---|---|
-| Ontologie | https://roukiatou-zongo.github.io/ELIORA-G1-Sante-public/ontology/sante/ |
-| Thésaurus | https://roukiatou-zongo.github.io/ELIORA-G1-Sante-public/vocab/sante/ |
-| Schéma SKOS | https://roukiatou-zongo.github.io/ELIORA-G1-Sante-public/vocab/sante/SchemaSante |
+| Ontologie | https://eliora-g1.github.io/ELIORA-G1-Sante-public/ontology/sante/ |
+| Thésaurus | https://eliora-g1.github.io/ELIORA-G1-Sante-public/vocab/sante/ |
+| Schéma SKOS | https://eliora-g1.github.io/ELIORA-G1-Sante-public/vocab/sante/SchemaSante|
 
 ## Organisation
 - `ontology/sante/` : ontologie du domaine Santé
