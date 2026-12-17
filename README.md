@@ -7,7 +7,7 @@ Artefacts du projet ÉLIORA (M2 ILSII, UJKZ), domaine Santé, dont la publicatio
 |---|---|
 | Ontologie | https://eliora-g1.github.io/ELIORA-G1-Sante-public/ontology/sante/ |
 | Thésaurus | https://eliora-g1.github.io/ELIORA-G1-Sante-public/vocab/sante/ |
-| Schéma SKOS | https://eliora-g1.github.io/ELIORA-G1-Sante-public/vocab/sante/SchemaSante |
+| Schéma SKOS | https://eliora-g1.github.io/ELIORA-G1-Sante-public/vocab/sante/SchemaSante|
 
 ## Organisation
 - `ontology/sante/` : ontologie du domaine Santé
